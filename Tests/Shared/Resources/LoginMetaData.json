@@ -1,0 +1,24 @@
+{
+  "Processes": [
+    {
+      "ProcessName": "UserAuthentication",
+      "Stages": [
+        {
+          "StageName": "Login",
+          "Variations": [
+            {
+              "VariationName": "LoginAsCustomRole",
+              "VariationDescription": "Validate login as Admin to check if successful login or not",
+              "VariationSteps": "Step 1: Reach onto login Screen, Step 2: Supply valid Admin Credentials, Step 3: Click onto login button",
+              "ExpectedOutcome": "User should be able to redirect to dashboard upon successful login event",
+              "Priority": "High",
+              "Severity": "Blocker",
+              "BugOrDefectStatus": "New",
+              "ImagePathOrNote": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

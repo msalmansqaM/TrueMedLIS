@@ -1,0 +1,89 @@
+{
+  "Processes": [
+    {
+      "ProcessName": "LaboratoryRequisition",
+      "Stages": [
+        {
+          "StageName": "OrderEntry",
+          "Variations": [
+            {
+              "VariationName": "AdminEntry",
+              "VariationDescription": "Validate login with valid username and valid password to check if successfully login or not",
+              "VariationSteps": "Step 1: Reach onto login Screen, Step 2: Supply valid Credentials, Step 3: Click onto login button",
+              "ExpectedOutcome": "User should be able to redirect to dashboard upon successful login event",
+              "Priority": "High",
+              "Severity": "Blocker",
+              "BugOrDefectStatus": "New",
+              "ImagePathOrNote": "",
+              "ProcessName": "LaboratoryRequisition",
+              "GeneralApiSuccess": null,
+              "CoreApiSuccess": null,
+              "ApiLogs": null,
+              "IsMandatoryConditionSuccess": null
+            }
+          ]
+        },
+        {
+          "StageName": "RequisitionSummary",
+          "Variations": [
+            {
+              "VariationName": "AdminRequisitionSummary",
+              "VariationDescription": "Validate requisition summary screen after submitting lab order",
+              "VariationSteps": "Step 1: Navigate to Requisition Summary, Step 2: Verify submitted requisition details",
+              "ExpectedOutcome": "Requisition summary should display correct details for submitted order",
+              "Priority": "High",
+              "Severity": "Blocker",
+              "BugOrDefectStatus": "New",
+              "ImagePathOrNote": "",
+              "ProcessName": "LaboratoryRequisition",
+              "GeneralApiSuccess": null,
+              "CoreApiSuccess": null,
+              "ApiLogs": null,
+              "IsMandatoryConditionSuccess": null
+            }
+          ]
+        },
+        {
+          "StageName": "ReviewRequisition",
+          "Variations": [
+            {
+              "VariationName": "AdminReviewRequisition",
+              "VariationDescription": "Validate review requisition screen for correctness of data",
+              "VariationSteps": "Step 1: Navigate to Review Requisition, Step 2: Verify data accuracy, Step 3: Approve or Reject requisition",
+              "ExpectedOutcome": "Requisition review process should complete successfully with correct data",
+              "Priority": "High",
+              "Severity": "Blocker",
+              "BugOrDefectStatus": "New",
+              "ImagePathOrNote": "",
+              "ProcessName": "LaboratoryRequisition",
+              "GeneralApiSuccess": null,
+              "CoreApiSuccess": null,
+              "ApiLogs": null,
+              "IsMandatoryConditionSuccess": null
+            }
+          ]
+        },
+        {
+          "StageName": "ViewRequisition",
+          "Variations": [
+            {
+              "VariationName": "AdminViewRequisition",
+              "VariationDescription": "Validate viewing requisition details functionality",
+              "VariationSteps": "Step 1: Navigate to View Requisition, Step 2: Verify all requisition details are displayed correctly",
+              "ExpectedOutcome": "All requisition details should be displayed accurately",
+              "Priority": "High",
+              "Severity": "Blocker",
+              "BugOrDefectStatus": "New",
+              "ImagePathOrNote": "",
+              "ProcessName": "LaboratoryRequisition",
+              "GeneralApiSuccess": null,
+              "CoreApiSuccess": null,
+              "ApiLogs": null,
+              "IsMandatoryConditionSuccess": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

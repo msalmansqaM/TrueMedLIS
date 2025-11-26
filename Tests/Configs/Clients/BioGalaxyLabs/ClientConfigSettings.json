@@ -1,0 +1,29 @@
+{
+  "Roles": [
+    {
+      "RoleName": "FacilityUser",
+      "UserTypes": [
+        { "TypeName": "Collector", "Username": "collector@clienta.com", "Password": "CollectorPass123!" },
+        { "TypeName": "Physician", "Username": "physician@clienta.com", "Password": "PhysicianPass123!" },
+        { "TypeName": "Nurse", "Username": "nurse@clienta.com", "Password": "NursePass123!" },
+        { "TypeName": "OfficeStaff", "Username": "officestaff@clienta.com", "Password": "OfficeStaffPass123!" }
+      ]
+    },
+    {
+      "RoleName": "LabUser",
+      "UserTypes": [
+        { "TypeName": "LabUser", "Username": "labuser@clienta.com", "Password": "LabUserPass123!" },
+        { "TypeName": "LabAdmin", "Username": "labadmin@clienta.com", "Password": "LabAdminPass123!" },
+        { "TypeName": "Accessioner", "Username": "accessioner@clienta.com", "Password": "AccessionerPass123!" },
+        { "TypeName": "Phlebotomist", "Username": "phlebotomist@clienta.com", "Password": "PhlebotomistPass123!" },
+        { "TypeName": "ShadowboxUser", "Username": "shadowbox@clienta.com", "Password": "ShadowboxPass123!" }
+      ]
+    },
+    {
+      "RoleName": "Admin",
+      "UserTypes": [
+        { "TypeName": "Admin", "Username": "muhammadsalman@truemedit.com", "Password": "Qweasd123!!" }
+      ]
+    }
+  ]
+}

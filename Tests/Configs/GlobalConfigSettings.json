@@ -1,0 +1,11 @@
+{
+  "DefaultEnvironment": "QA",
+  "SupportedEnvironments": [ "QA", "Prod" ],
+  "EnableParallelExecution": true,
+  "BrowserSettings": {
+    "DefaultBrowser": "chromium",
+    "SupportedBrowsers": [ "chromium", "chrome", "firefox", "msedge" ],
+    "Headless": false,
+    "DefaultTimeout": 240000
+  },
+  "Reporting": { "ReportsPath": "ProjectResources/TestResults/" } }

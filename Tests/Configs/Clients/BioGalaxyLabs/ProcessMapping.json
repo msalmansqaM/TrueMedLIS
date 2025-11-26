@@ -1,0 +1,60 @@
+[
+  {
+    "ProcessName": "LaboratoryRequisition",
+    "Enabled": true,
+    "Stages": [
+      {
+        "StageName": "OrderEntry",
+        "Enabled": true,
+        "Variations": [
+          {
+            "Name": "AdminEntry",
+            "Enabled": true,
+            "Description": "Admin fills the New Requisition form, reviews all entered details, and submits the requisition successfully.",
+            "LoginRole": "Admin",
+            "LoginUserType": "Admin"
+          }
+        ]
+      },
+      {
+        "StageName": "ReviewRequisition",
+        "Enabled": true,
+        "Variations": [
+          {
+            "Name": "AdminReviewRequisition",
+            "Enabled": true,
+            "Description": "--.",
+            "LoginRole": "Admin",
+            "LoginUserType": "Admin"
+          }
+        ]
+      },
+      {
+        "StageName": "RequisitionSummary",
+        "Enabled": true,
+        "Variations": [
+          {
+            "Name": "AdminRequisitionSummary",
+            "Enabled": true,
+            "Description": "--",
+            "LoginRole": "Admin",
+            "LoginUserType": "Admin"
+          }
+        ]
+      },
+      {
+        "StageName": "ViewRequisition",
+        "Enabled": true,
+        "Variations": [
+          {
+            "Name": "AdminViewRequisition",
+            "Enabled": true,
+            "Description": "--",
+            "LoginRole": "Admin",
+            "LoginUserType": "Admin"
+          }
+        ]
+      }
+    ]
+  }
+]

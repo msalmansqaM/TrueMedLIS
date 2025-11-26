@@ -1,0 +1,25 @@
+{
+  "Locators": {
+    "Username": "input[placeholder='Username']",
+    "Password": "input[placeholder='Password']",
+    "SignInButton": "button:has-text('Sign In')",
+    "MyFavoriteMenuHeaderText": "//h3[contains(text(),'My Favorites Menu')]"
+
+  },
+  "PageUrls": {
+    "LoginPage": "/login",
+    "MyFavoritesPage": "/MyFavorites"
+  },
+  "APIUrls": {
+    "TokenAPI": "/api/Account/v2/Token",
+    "GetUserFavouriteMenuAPI": "/api/Account/GetUserFavouriteMenu",
+    "GetLogoV2API": "/api/Master/TenantManagement/GetLogoV2"
+
+
+  }
+}
+
+
+
+
+

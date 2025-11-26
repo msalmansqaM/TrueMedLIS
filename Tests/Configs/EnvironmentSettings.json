@@ -1,0 +1,10 @@
+{
+  "QA": {
+    "AppBaseURL": "https://demolab.perfectlims.com",
+    "APIBaseURL": "https://tmpoapigetwayscus-qa.azurewebsites.net"
+  },
+  "Prod": {
+    "BaseURL": "",
+    "APIBaseURL": ""
+  }
+}

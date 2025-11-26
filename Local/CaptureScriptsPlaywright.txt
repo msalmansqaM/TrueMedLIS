@@ -1,0 +1,5 @@
+Goto first this directory: 
+C:\Users\muhammad.salman\source\repos\WebUIAutomation\TrueMedLIS\bin\Debug\net8.0 (Here your playwright.ps1 exist)
+
+Now Execute Below command to capture code
+powershell -ExecutionPolicy Bypass -File .\playwright.ps1 codegen https://demolab.perfectlims.com/login
